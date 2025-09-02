@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Tip Calculator</title>
+    <link rel="stylesheet" href="../css/tipcalculator.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Tip Calculator</h1>
+
+        <!-- Bill Amount -->
+        <div class="input-group"> 
+            <label for="billAmount">Total Bill Amount:</label>
+            <input type="number" id="billAmount" placeholder="Enter total bill" />
+        </div>  
+
+        <!-- Tip Percentage -->
+        <div class="input-group">
+            <label for="tipPercentage">Tip Percentage:</label>
+            <select id="tipPercentage">
+                <option value="10">10%</option>
+                <option value="15" selected>15%</option>
+                <option value="20">20%</option>
+                <option value="25">25%</option>
+                <option value="custom">Custom%</option>
+            </select>
+            <input type="number" id="customTip" placeholder="Enter custom percentage" style="display:none;" />
+        </div>
+
+        <!-- Split Bill -->
+        <div class="input-group">
+            <label for="splitBill">Split Between (People):</label>
+            <input type="number" id="splitBill" value="1" min="1" />
+        </div>
+
+        <!-- Results -->
+        <div class="result">
+            <p><strong>Calculated Tip:</strong> $<span id="calculatedTip">0.00</span></p>
+            <p><strong>Total Amount (Bill + Tip):</strong> $<span id="totalAmount">0.00</span></p>
+            <p><strong>Amount Per Person:</strong> $<span id="amountPerPerson">0.00</span></p>
+        </div>
+
+        <button onclick="calculateTip()">Calculate Tip</button>
+    </div>
+
+    <script src="../js/tipcalculator.js"></script>
+</body>
+</html>
